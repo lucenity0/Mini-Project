@@ -1,0 +1,35 @@
+{
+  "fixed_time": {
+    "reward_mean": -0.8474477169398008,
+    "reward_ci95": 0.008296744423181334,
+    "queue_mean": 243.52840032055053,
+    "queue_ci95": 0.9798082498032967,
+    "max_wait_mean": 90.47222222222223,
+    "max_wait_ci95": 0.05444444444444135,
+    "emergency_served_mean": 0.9375,
+    "emergency_served_ci95": 0.06237394695912115,
+    "n_seeds": 3
+  },
+  "legacy_ql": {
+    "reward_mean": -0.8138028623429121,
+    "reward_ci95": 0.017365816394821605,
+    "queue_mean": 230.69606748048537,
+    "queue_ci95": 5.819913559053577,
+    "max_wait_mean": 90.44537037037037,
+    "max_wait_ci95": 0.05354728924644574,
+    "emergency_served_mean": 0.9722222222222222,
+    "emergency_served_ci95": 0.05444444444444447,
+    "n_seeds": 3
+  },
+  "ppo": {
+    "reward_mean": -0.8350929866007061,
+    "reward_ci95": 0.022995024342686823,
+    "queue_mean": 238.9918085095875,
+    "queue_ci95": 3.726308718157597,
+    "max_wait_mean": 90.5,
+    "max_wait_ci95": 0.0,
+    "emergency_served_mean": 1.0,
+    "emergency_served_ci95": 0.0,
+    "n_seeds": 3
+  }
+}

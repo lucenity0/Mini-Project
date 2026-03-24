@@ -1,0 +1,42 @@
+{
+  "train_config": {
+    "seed": 42,
+    "episodes": 120,
+    "steps_per_episode": 240,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_ratio": 0.2,
+    "actor_lr": 0.0003,
+    "critic_lr": 0.001,
+    "update_epochs": 4,
+    "entropy_coef": 0.01,
+    "value_coef": 0.5,
+    "hidden_size": 64,
+    "max_grad_norm": 0.5,
+    "curriculum": "linear"
+  },
+  "env_config": {
+    "min_green_steps": 8,
+    "max_green_steps": 45,
+    "queue_cap": 60,
+    "emergency_prob": 0.02,
+    "preemption_cap_steps": 12,
+    "preemption_recovery_steps": 8,
+    "base_arrival_rate": 0.9,
+    "base_service_rate": 1.2,
+    "switch_penalty": 0.15,
+    "wait_penalty_coef": 0.1,
+    "emergency_delay_penalty": 0.35,
+    "emergency_served_bonus": 2.0
+  },
+  "last_update_stats": {
+    "actor_loss": -0.0005862885833884945,
+    "critic_loss": 24084965.0,
+    "entropy": 0.3587423861026764,
+    "mean_return": -4660.861328125
+  },
+  "outputs": {
+    "metrics_csv": "outputs/metrics.csv",
+    "attributions_json": "outputs/attributions_latest.json"
+  }
+}
